@@ -1,1 +1,1 @@
-free_vps:kubesail.com
+wiki
